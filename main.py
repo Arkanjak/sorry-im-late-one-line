@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Sorry — my brain marked you 'replied' hours ago and closed the tab; "
-    "my thumbs just found the appeal form."
+    "Sorry — my brain marked you 'replied' this morning, filed it under done, "
+    "and closed the tab; my thumbs only just found the appeal form, in triplicate."
 )
 
 
